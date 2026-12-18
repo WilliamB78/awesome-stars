@@ -280,7 +280,7 @@
 
 ## Kotlin 
 
-- [man15h/tellyscope](https://github.com/man15h/tellyscope) - Debloat your Android TV, install apps, browse and transfer files on it, all from your phone. no root, no PC.
+- [man15h/tellyscope](https://github.com/man15h/tellyscope) - The ultimate Google TV, Android TV and Fire TV companion app. Debloat, cast, sideload apps, transfer files, swap launchers, open a shell. Under 5MB, No root, no PC.
 - [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) - DroidDeck brings the SteamOS experience to Android
 - [jwlerch78/dashie-android-app](https://github.com/jwlerch78/dashie-android-app) - Dashie for Android — the family dashboard and Home Assistant kiosk app. AGPL-3.0.
 - [rushiforai/morphe-patches](https://github.com/rushiforai/morphe-patches) - New mask, same task.                                                                 All patches answer to Doom.
@@ -343,6 +343,7 @@
 
 ## Python 
 
+- [arxhr007/lxask](https://github.com/arxhr007/lxask) - Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust 
 - [openinvento/openinvento](https://github.com/openinvento/openinvento) - OpenInvento - Selfhosted Inventory Manager
 - [mbillow/localthings](https://github.com/mbillow/localthings) - Control your Samsung appliances from Home Assistant over your home network, with no cloud account.
 - [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) - A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
