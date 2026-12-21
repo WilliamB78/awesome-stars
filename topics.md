@@ -537,7 +537,7 @@
 - [encoredev/encore](https://github.com/encoredev/encore) - Encore lets AI agents ship to production safely, at scale, in your own cloud.
 - [DasCondor/kubefactory](https://github.com/DasCondor/kubefactory) - A first-person factory game that views and manages your Kubernetes clusters and Docker containers
 - [psviderski/uncloud](https://github.com/psviderski/uncloud) - A lightweight tool for deploying and managing containerised applications across a network of Docker hosts. Bridging the gap between Docker and Kubernetes ✨
-- [updatecli/updatecli](https://github.com/updatecli/updatecli) - A Declarative Update Policy Engine
+- [updatecli/updatecli](https://github.com/updatecli/updatecli) - Updatecli is an automation engine for keeping the entire software supply chain continuously up to date.
 - [kimdre/doco-cd](https://github.com/kimdre/doco-cd) - Docker Compose Continuous Deployment
 - [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support
 - [kOlapsis/maintenant](https://github.com/kOlapsis/maintenant) - Self-hosted monitoring for Docker, Kubernetes and uptime. Single Go binary, no agent config, live alerts. Drop a container, your stack is monitored.
@@ -906,7 +906,7 @@
 ## good-first-issue 
 
 - [SigNoz/signoz](https://github.com/SigNoz/signoz) - SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log mana
-- [updatecli/updatecli](https://github.com/updatecli/updatecli) - A Declarative Update Policy Engine
+- [updatecli/updatecli](https://github.com/updatecli/updatecli) - Updatecli is an automation engine for keeping the entire software supply chain continuously up to date.
 - [twentyhq/twenty](https://github.com/twentyhq/twenty) - The open alternative to Salesforce, designed for AI.
 
 ## graphql 
@@ -931,7 +931,7 @@
 - [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) - KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.
 - [AutomaApp/automa](https://github.com/AutomaApp/automa) - A browser extension for automating your browser by connecting blocks
 - [CalcProgrammer1/OpenRGB](https://github.com/CalcProgrammer1/OpenRGB) - Open source RGB lighting control that doesn't depend on manufacturer software. Supports Windows, Linux, MacOS.  Mirror of https://gitlab.com/CalcProgrammer1/OpenRGB.  Releases can be found on GitLab.
-- [updatecli/updatecli](https://github.com/updatecli/updatecli) - A Declarative Update Policy Engine
+- [updatecli/updatecli](https://github.com/updatecli/updatecli) - Updatecli is an automation engine for keeping the entire software supply chain continuously up to date.
 - [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) - Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the int
 - [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) - Automatically provision and manage TLS certificates in Kubernetes
 - [argoproj/argo-cd](https://github.com/argoproj/argo-cd) - Declarative Continuous Deployment for Kubernetes
@@ -1361,6 +1361,7 @@
 
 ## others 
 
+- [moghtech/cicada](https://github.com/moghtech/cicada) - 🦗 secure configuration distribution 🦗
 - [HeimdallOS/heimdall](https://github.com/HeimdallOS/heimdall) - A community-governed fork of Talos Linux, compatible with the Talos API
 - [grahamsz/rolltop](https://github.com/grahamsz/rolltop) - 
 - [laravel/go](https://github.com/laravel/go) - Laravel Go is a full-stack web framework for ambitious applications.
