@@ -585,7 +585,7 @@
 ## docker 
 
 - [alexistb2904/DashHub](https://github.com/alexistb2904/DashHub) - Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-
-- [openinvento/openinvento](https://github.com/openinvento/openinvento) - OpenInvento - Selfhosted Inventory Manager
+- [openinvento/openinvento](https://github.com/openinvento/openinvento) - OpenInvento is a selfhosted Inventory Manager - lightweight and easy to deploy
 - [aksiksi/compose2nix](https://github.com/aksiksi/compose2nix) - Generate a NixOS config from a Docker Compose project.
 - [DasCondor/kubefactory](https://github.com/DasCondor/kubefactory) - A first-person factory game that views and manages your Kubernetes clusters and Docker containers
 - [TheDuffman85/crowdsec-web-ui](https://github.com/TheDuffman85/crowdsec-web-ui) - A self-hosted dashboard for CrowdSec: investigate alerts, manage decisions, monitor runtime metrics, and send notifications from one responsive UI.
@@ -1542,7 +1542,7 @@
 
 ## productivity 
 
-- [openinvento/openinvento](https://github.com/openinvento/openinvento) - OpenInvento - Selfhosted Inventory Manager
+- [openinvento/openinvento](https://github.com/openinvento/openinvento) - OpenInvento is a selfhosted Inventory Manager - lightweight and easy to deploy
 - [will-be-done/will-be-done](https://github.com/will-be-done/will-be-done) - Local-first task manager with a visual weekly timeline. Works offline, syncs across devices, and self-hosts with one Docker command. Uses SQLite by default, so no external database is needed.
 - [victor-falcon/plain-week](https://github.com/victor-falcon/plain-week) - Minimal open-source weekly planner and to-do list. Free, MIT, self-hostable.
 - [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) - Collection of handy online tools for developers, with great UX.
@@ -1566,7 +1566,7 @@
 
 ## python 
 
-- [openinvento/openinvento](https://github.com/openinvento/openinvento) - OpenInvento - Selfhosted Inventory Manager
+- [openinvento/openinvento](https://github.com/openinvento/openinvento) - OpenInvento is a selfhosted Inventory Manager - lightweight and easy to deploy
 - [encoredev/encore](https://github.com/encoredev/encore) - Encore lets AI agents ship to production safely, at scale, in your own cloud.
 - [Ampixa/sanoTTS](https://github.com/Ampixa/sanoTTS) - sanoTTS (सानो = 'small' in Nepali): 8k-110k parameter neural TTS that runs anywhere, in the browser, or in Python with low-latency streaming.
 - [chinmay-sawant/gopdfsuit](https://github.com/chinmay-sawant/gopdfsuit) - GoPDFSuit - Ultra Fast PDF Engine (Gin Web + gopdflib +pypdfsuit)
@@ -1694,7 +1694,7 @@
 
 - [alexistb2904/DashHub](https://github.com/alexistb2904/DashHub) - Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-
 - [rustmailer/bichon](https://github.com/rustmailer/bichon) - Bichon – A lightweight, high-performance Rust email archiver with WebUI
-- [openinvento/openinvento](https://github.com/openinvento/openinvento) - OpenInvento - Selfhosted Inventory Manager
+- [openinvento/openinvento](https://github.com/openinvento/openinvento) - OpenInvento is a selfhosted Inventory Manager - lightweight and easy to deploy
 - [will-be-done/will-be-done](https://github.com/will-be-done/will-be-done) - Local-first task manager with a visual weekly timeline. Works offline, syncs across devices, and self-hosts with one Docker command. Uses SQLite by default, so no external database is needed.
 - [TheDuffman85/crowdsec-web-ui](https://github.com/TheDuffman85/crowdsec-web-ui) - A self-hosted dashboard for CrowdSec: investigate alerts, manage decisions, monitor runtime metrics, and send notifications from one responsive UI.
 - [Kha-kis/dashgate](https://github.com/Kha-kis/dashgate) - Self-hosted application gateway with multi-method auth, group-based access control, and auto-discovery
